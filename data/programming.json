@@ -1,0 +1,477 @@
+
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Transfer Main Language", "Home Tool Markup Language"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which language is primarily used to style web pages?",
+    "options": ["HTML", "CSS", "SQL", "Python"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which symbol is used to end most JavaScript statements?",
+    "options": ["#", ";", "@", "$"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which keyword declares a variable in JavaScript?",
+    "options": ["var", "print", "define", "include"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which HTML tag creates a paragraph?",
+    "options": ["<h1>", "<p>", "<div>", "<br>"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which language is known for its use in data science and AI?",
+    "options": ["Python", "HTML", "CSS", "XML"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does CSS stand for?",
+    "options": ["Computer Style Sheets", "Cascading Style Sheets", "Creative Styling System", "Colorful Style Syntax"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which HTML tag inserts an image?",
+    "options": ["<image>", "<pic>", "<img>", "<src>"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which function displays a message in the JavaScript console?",
+    "options": ["console.log()", "print.screen()", "show.message()", "display()"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which extension is commonly used for JavaScript files?",
+    "options": [".html", ".css", ".js", ".java"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which HTML tag creates a hyperlink?",
+    "options": ["<link>", "<a>", "<href>", "<url>"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which data type represents true or false?",
+    "options": ["String", "Boolean", "Number", "Array"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which operator checks strict equality in JavaScript?",
+    "options": ["=", "==", "===", "!="],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which command initializes a Git repository?",
+    "options": ["git start", "git init", "git create", "git open"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does CPU stand for?",
+    "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Control Processing User"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which HTML tag creates the largest default heading?",
+    "options": ["<h6>", "<head>", "<h1>", "<heading>"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which keyword is used to define a function in JavaScript?",
+    "options": ["function", "method", "func", "define"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which CSS property changes text colour?",
+    "options": ["background", "font-style", "color", "text-size"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which language is commonly used to query relational databases?",
+    "options": ["SQL", "CSS", "HTML", "Bash"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does RAM stand for?",
+    "options": ["Read Access Memory", "Random Access Memory", "Run Active Module", "Rapid Application Machine"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which JavaScript method adds an item to the end of an array?",
+    "options": ["push()", "pop()", "shift()", "slice()"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which HTML attribute provides alternative text for an image?",
+    "options": ["title", "alt", "name", "description"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which CSS property rounds the corners of an element?",
+    "options": ["border-style", "corner-radius", "border-radius", "outline"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Git command shows the current repository status?",
+    "options": ["git status", "git check", "git view", "git list"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does API stand for?",
+    "options": ["Application Programming Interface", "Advanced Program Internet", "Applied Processing Instruction", "Application Process Integration"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the result of 5 + 3 * 2 in most programming languages?",
+    "options": ["16", "11", "13", "10"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which JavaScript method converts a JSON string into an object?",
+    "options": ["JSON.stringify()", "JSON.parse()", "JSON.convert()", "JSON.object()"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the index of the first element in a JavaScript array?",
+    "options": ["0", "1", "-1", "2"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which loop executes at least once before checking its condition?",
+    "options": ["for", "while", "do...while", "for...in"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does DOM stand for?",
+    "options": ["Data Object Model", "Document Object Model", "Digital Ordinance Model", "Document Orientation Method"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which JavaScript method selects the first matching CSS selector?",
+    "options": ["getElementById()", "querySelector()", "querySelectorAll()", "getElementsByClassName()"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does the typeof operator return for a string?",
+    "options": ["text", "string", "character", "object"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which data structure follows Last In, First Out?",
+    "options": ["Queue", "Stack", "Tree", "Graph"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which HTTP method is commonly used to retrieve data?",
+    "options": ["POST", "DELETE", "GET", "PATCH"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the output of Boolean(0) in JavaScript?",
+    "options": ["true", "false", "0", "undefined"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which JavaScript method creates a new array by transforming each element?",
+    "options": ["filter()", "map()", "reduce()", "find()"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Git command downloads and integrates remote changes?",
+    "options": ["git push", "git pull", "git commit", "git init"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which CSS layout system is designed for one-dimensional layouts?",
+    "options": ["Grid", "Flexbox", "Float", "Position"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does SQL JOIN do?",
+    "options": ["Deletes tables", "Combines rows from related tables", "Creates a database", "Changes passwords"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which keyword prevents reassignment of a JavaScript variable?",
+    "options": ["let", "var", "const", "static"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the average time complexity of searching a key in a well-distributed hash table?",
+    "options": ["O(n)", "O(log n)", "O(1)", "O(n²)"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Python keyword handles exceptions?",
+    "options": ["catch", "try", "error", "handle"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does npm stand for?",
+    "options": ["Node Package Manager", "New Programming Method", "Network Package Module", "Node Process Machine"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which method removes the last element from a JavaScript array?",
+    "options": ["shift()", "pop()", "slice()", "unshift()"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the purpose of a primary key in a database?",
+    "options": ["To sort records", "To uniquely identify each row", "To encrypt data", "To connect to the internet"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which HTML element is used to collect user input?",
+    "options": ["<input>", "<meta>", "<section>", "<footer>"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which JavaScript feature allows asynchronous operations to be written in a sequential style?",
+    "options": ["async/await", "switch/case", "for/in", "typeof"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the result of the expression 10 % 3?",
+    "options": ["0", "1", "2", "3"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which command creates a new Git branch named feature?",
+    "options": ["git branch feature", "git new feature", "git create feature", "git init feature"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is a recursive function?",
+    "options": ["A function that calls itself", "A function without parameters", "A function that runs only once", "A function that returns a string"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which algorithmic technique solves a problem by breaking it into smaller overlapping subproblems?",
+    "options": ["Greedy method", "Dynamic programming", "Linear search", "Brute force only"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the worst-case time complexity of binary search on a sorted array?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which data structure is commonly used to implement a priority queue efficiently?",
+    "options": ["Stack", "Binary heap", "Linked list only", "Hash set"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the main purpose of database normalization?",
+    "options": ["Increase duplication", "Reduce redundancy and improve data integrity", "Make queries impossible", "Remove primary keys"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which sorting algorithm has an average time complexity of O(n log n) and is generally not stable in its common in-place form?",
+    "options": ["Bubble sort", "Selection sort", "Quicksort", "Insertion sort"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does a closure in JavaScript allow a function to do?",
+    "options": ["Access variables from its lexical scope", "Delete its parent function", "Run without memory", "Change HTML automatically"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which principle states that software modules should be open for extension but closed for modification?",
+    "options": ["Single Responsibility Principle", "Open-Closed Principle", "Dependency Inversion Principle", "Interface Segregation Principle"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which concurrency problem occurs when multiple processes wait indefinitely for resources held by one another?",
+    "options": ["Starvation only", "Deadlock", "Caching", "Fragmentation"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the worst-case time complexity of merge sort?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(n²)"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which database property in ACID ensures a transaction is all-or-nothing?",
+    "options": ["Consistency", "Isolation", "Atomicity", "Durability"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is a race condition?",
+    "options": ["A sorting error", "A result that depends on the timing of concurrent operations", "A network address conflict", "A compiler warning"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which traversal of a binary search tree visits values in sorted order?",
+    "options": ["Preorder", "Postorder", "Inorder", "Level order"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does Big O notation describe?",
+    "options": ["Exact execution time", "Asymptotic growth of resource usage", "Programming language version", "Memory address size"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which cryptographic technique uses a public key and a private key?",
+    "options": ["Symmetric encryption", "Asymmetric encryption", "Hashing only", "Compression"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the purpose of an index in a relational database?",
+    "options": ["Speed up data retrieval", "Automatically encrypt every row", "Replace all tables", "Prevent all updates"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which principle hides internal implementation details and exposes a controlled interface?",
+    "options": ["Encapsulation", "Recursion", "Compilation", "Iteration"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which graph algorithm finds shortest paths from a single source when edge weights are non-negative?",
+    "options": ["Kruskal's algorithm", "Dijkstra's algorithm", "Prim's algorithm", "Depth-first search"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does a database transaction isolation level control?",
+    "options": ["How concurrent transactions interact", "How files are compressed", "How passwords are displayed", "How tables are named"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which design pattern ensures a class has only one shared instance?",
+    "options": ["Factory", "Observer", "Singleton", "Adapter"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the space complexity of a recursive depth-first search on a graph in the worst case?",
+    "options": ["O(1)", "O(V)", "O(E²)", "O(log V)"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which HTTP status code means that a request was successful and a resource was created?",
+    "options": ["200", "201", "301", "404"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the purpose of a foreign key?",
+    "options": ["Uniquely encrypt a row", "Reference a key in another or the same table", "Sort database columns", "Create a backup"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which JavaScript mechanism schedules a callback after the current call stack is empty?",
+    "options": ["Event loop", "CSS parser", "HTML renderer", "Garbage collector only"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which algorithm finds a minimum spanning tree using edges in increasing order while avoiding cycles?",
+    "options": ["Dijkstra's algorithm", "Kruskal's algorithm", "Floyd-Warshall algorithm", "Bellman-Ford algorithm"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the main purpose of a mutex?",
+    "options": ["Compress data", "Provide mutual exclusion for shared resources", "Sort an array", "Encrypt network traffic"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which SQL clause filters grouped results after aggregation?",
+    "options": ["WHERE", "HAVING", "ORDER BY", "LIMIT"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the worst-case time complexity of searching for an element in an unsorted array?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which architecture separates an application into presentation, business logic and data layers?",
+    "options": ["Three-tier architecture", "Peer-to-peer only", "Flat-file architecture", "Single instruction architecture"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What does the CAP theorem say about a distributed data system during a network partition?",
+    "options": ["It must always provide all three guarantees", "It must trade off consistency or availability", "It cannot store data", "It must stop all transactions permanently"],
+    "answer": 1,
+    "difficulty": "hard"
+  }
+]

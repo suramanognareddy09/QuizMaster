@@ -1,0 +1,453 @@
+
+[
+  {
+    "question": "Guess the missing number: 1, 2, 3, 4, ?",
+    "options": ["5", "6", "7", "8"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 5, 10, 15, 20, ?",
+    "options": ["22", "25", "30", "35"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 2, 4, 6, 8, ?",
+    "options": ["9", "10", "11", "12"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 10, 20, 30, 40, ?",
+    "options": ["45", "50", "55", "60"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 3, 6, 9, 12, ?",
+    "options": ["13", "14", "15", "18"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 1, 3, 5, 7, ?",
+    "options": ["8", "9", "10", "11"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 100, 90, 80, 70, ?",
+    "options": ["50", "55", "60", "65"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 2, 4, 8, 16, ?",
+    "options": ["24", "28", "30", "32"],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 11, 22, 33, 44, ?",
+    "options": ["50", "55", "60", "66"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 50, 45, 40, 35, ?",
+    "options": ["25", "28", "30", "32"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 7, 14, 21, 28, ?",
+    "options": ["32", "35", "36", "42"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 1, 4, 7, 10, ?",
+    "options": ["11", "12", "13", "14"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 9, 18, 27, 36, ?",
+    "options": ["40", "42", "45", "48"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 20, 18, 16, 14, ?",
+    "options": ["10", "11", "12", "13"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 6, 12, 18, 24, ?",
+    "options": ["28", "30", "32", "36"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 1, 2, 4, 7, 11, ?",
+    "options": ["14", "15", "16", "17"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 15, 30, 45, 60, ?",
+    "options": ["65", "70", "75", "80"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 4, 8, 12, 16, ?",
+    "options": ["18", "20", "22", "24"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 81, 72, 63, 54, ?",
+    "options": ["36", "42", "45", "48"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 2, 5, 8, 11, ?",
+    "options": ["12", "13", "14", "15"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 5, 25, 125, ?",
+    "options": ["250", "375", "500", "625"],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 30, 25, 20, 15, ?",
+    "options": ["5", "8", "10", "12"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 1, 10, 100, 1000, ?",
+    "options": ["10000", "5000", "2000", "1100"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 13, 26, 39, 52, ?",
+    "options": ["60", "65", "66", "70"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 8, 16, 24, 32, ?",
+    "options": ["36", "38", "40", "48"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What comes next: 2, 6, 12, 20, 30, ?",
+    "options": ["40", "42", "44", "48"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 3, 9, 27, 81, ?",
+    "options": ["162", "189", "243", "324"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 1, 4, 9, 16, 25, ?",
+    "options": ["30", "36", "40", "49"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 2, 5, 10, 17, 26, ?",
+    "options": ["35", "36", "37", "38"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 1, 1, 2, 3, 5, 8, ?",
+    "options": ["11", "12", "13", "15"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 100, 81, 64, 49, ?",
+    "options": ["25", "30", "36", "40"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 4, 9, 19, 39, 79, ?",
+    "options": ["149", "159", "169", "179"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 7, 12, 19, 28, 39, ?",
+    "options": ["48", "50", "52", "54"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 2, 3, 5, 8, 12, 17, ?",
+    "options": ["21", "22", "23", "24"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 5, 11, 23, 47, ?",
+    "options": ["93", "94", "95", "96"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 1, 8, 27, 64, ?",
+    "options": ["100", "125", "144", "216"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 2, 10, 30, 68, ?",
+    "options": ["100", "120", "130", "150"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 121, 100, 81, 64, ?",
+    "options": ["36", "42", "49", "56"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 3, 7, 15, 31, 63, ?",
+    "options": ["95", "111", "127", "129"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 10, 13, 19, 28, 40, ?",
+    "options": ["50", "53", "55", "58"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 1, 2, 6, 24, 120, ?",
+    "options": ["240", "360", "600", "720"],
+    "answer": 3,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 64, 32, 16, 8, ?",
+    "options": ["2", "4", "6", "10"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 6, 11, 21, 36, 56, ?",
+    "options": ["71", "76", "81", "86"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 2, 12, 36, 80, 150, ?",
+    "options": ["210", "216", "252", "280"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 9, 18, 36, 72, ?",
+    "options": ["108", "126", "144", "162"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 11, 22, 44, 88, ?",
+    "options": ["132", "154", "176", "188"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 1, 5, 14, 30, 55, ?",
+    "options": ["81", "86", "91", "96"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 625, 125, 25, 5, ?",
+    "options": ["0", "1", "2", "4"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 2, 7, 17, 37, 77, ?",
+    "options": ["147", "150", "157", "167"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What comes next: 1, 3, 6, 10, 15, 21, ?",
+    "options": ["26", "27", "28", "30"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 2, 6, 18, 54, 162, ?",
+    "options": ["324", "486", "512", "648"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 1, 4, 13, 40, 121, ?",
+    "options": ["242", "300", "364", "400"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 3, 8, 18, 38, 78, ?",
+    "options": ["148", "156", "158", "168"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 2, 9, 28, 65, 126, ?",
+    "options": ["196", "217", "225", "256"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 1, 5, 17, 53, 161, ?",
+    "options": ["323", "423", "483", "485"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 4, 10, 22, 46, 94, ?",
+    "options": ["180", "186", "190", "194"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 1, 2, 6, 15, 31, 56, ?",
+    "options": ["82", "88", "92", "98"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 2, 5, 14, 41, 122, ?",
+    "options": ["243", "325", "365", "368"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 5, 6, 9, 14, 21, 30, ?",
+    "options": ["39", "40", "41", "42"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 2, 3, 7, 16, 32, 57, ?",
+    "options": ["83", "88", "93", "98"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 1, 4, 10, 20, 35, 56, ?",
+    "options": ["70", "76", "84", "90"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 3, 4, 8, 17, 33, 58, ?",
+    "options": ["84", "90", "94", "98"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 2, 4, 12, 48, 240, ?",
+    "options": ["720", "960", "1200", "1440"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 10, 21, 43, 87, 175, ?",
+    "options": ["300", "325", "351", "375"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 1, 9, 25, 49, 81, ?",
+    "options": ["100", "111", "121", "144"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 2, 8, 32, 128, ?",
+    "options": ["256", "384", "512", "640"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 7, 21, 42, 70, 105, ?",
+    "options": ["140", "147", "154", "168"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 1, 2, 5, 14, 41, ?",
+    "options": ["100", "112", "122", "124"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 6, 13, 27, 55, 111, ?",
+    "options": ["220", "221", "222", "223"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 1, 8, 21, 40, 65, ?",
+    "options": ["90", "96", "98", "100"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 2, 11, 38, 119, 362, ?",
+    "options": ["1080", "1089", "1091", "1094"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 3, 13, 43, 133, 403, ?",
+    "options": ["1009", "1203", "1213", "1303"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 4, 7, 13, 25, 49, ?",
+    "options": ["95", "96", "97", "99"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What comes next: 1, 6, 15, 28, 45, ?",
+    "options": ["60", "64", "66", "70"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 2, 7, 26, 101, 402, ?",
+    "options": ["1205", "1605", "1609", "1610"],
+    "answer": 2,
+    "difficulty": "hard"
+  }
+]

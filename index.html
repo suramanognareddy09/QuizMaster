@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b18">
+    <title>QuizMaster | Test Your Knowledge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <!-- AUTHENTICATION -->
+        <section id="auth-section" class="auth-section">
+            <div class="auth-card">
+                <div class="brand">
+                    <div class="brand-icon">Q</div>
+                    <span>Quiz<span class="brand-highlight">Master</span></span>
+                </div>
+
+                <div id="login-form">
+                    <h1>Welcome back</h1>
+                    <p class="auth-subtitle">Log in and continue your learning journey.</p>
+
+                    <form id="loginForm">
+                        <label for="loginUsername">Username</label>
+                        <input id="loginUsername" type="text" placeholder="Enter your username" required>
+
+                        <label for="loginPassword">Password</label>
+                        <input id="loginPassword" type="password" placeholder="Enter your password" required>
+
+                        <button type="submit" class="primary-btn">Login</button>
+                    </form>
+
+                    <p class="auth-switch">Don't have an account?
+                        <button type="button" id="show-register">Register</button>
+                    </p>
+                </div>
+
+                <div id="register-form" class="hidden">
+                    <h1>Create account</h1>
+                    <p class="auth-subtitle">Join QuizMaster and test your skills.</p>
+
+                    <form id="registerForm">
+                        <label for="registerUsername">Username</label>
+                        <input id="registerUsername" type="text" placeholder="Choose a username" required>
+
+                        <label for="registerPassword">Password</label>
+                        <input id="registerPassword" type="password" placeholder="Create a password" required>
+
+                        <label for="confirmPassword">Confirm password</label>
+                        <input id="confirmPassword" type="password" placeholder="Enter password again" required>
+
+                        <button type="submit" class="primary-btn">Create Account</button>
+                    </form>
+
+                    <p class="auth-switch">Already registered?
+                        <button type="button" id="show-login">Login</button>
+                    </p>
+                </div>
+
+                <p id="auth-message" class="message"></p>
+            </div>
+        </section>
+
+
+        <!-- MAIN APPLICATION -->
+        <section id="main-app" class="main-app hidden">
+
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+                <div class="sidebar-brand">
+                    <div class="brand-icon">Q</div>
+                    <span>Quiz<span class="brand-highlight">Master</span></span>
+                </div>
+
+                <p class="sidebar-label">MENU</p>
+
+                <nav class="sidebar-nav">
+                    <button class="nav-link active" id="nav-dashboard" data-page="dashboard">
+                        <span>⌂</span> Dashboard
+                    </button>
+
+                    <p class="sidebar-label">QUIZ CATEGORIES</p>
+
+                    <button class="nav-link category-nav" data-category="general-knowledge">
+                        <span>🌍</span> General Knowledge
+                    </button>
+
+                    <button class="nav-link category-nav" data-category="programming">
+                        <span>💻</span> Programming
+                    </button>
+
+                    <button class="nav-link category-nav" data-category="mathematics">
+                        <span>📐</span> Mathematics
+                    </button>
+
+                    <button class="nav-link category-nav" data-category="logical-reasoning">
+                        <span>🧠</span> Logical Reasoning
+                    </button>
+
+                    <button class="nav-link category-nav" data-category="number-guessing">
+                        <span>🔢</span> Number Guessing
+                    </button>
+                </nav>
+
+                <div class="sidebar-bottom">
+                    <button type="button" id="profile-button" class="profile-button">
+                        <span class="profile-avatar">👤</span>
+                        <span id="sidebar-username">My Profile</span>
+                        <span class="profile-arrow">⌄</span>
+                    </button>
+
+                    <button type="button" id="logout-button" class="nav-link logout-button">
+                        <span>↪</span> Logout
+                    </button>
+                </div>
+
+                <!-- PROFILE PANEL -->
+                <div id="profile-panel" class="profile-panel hidden">
+                    <button type="button" id="close-profile" class="close-profile">×</button>
+                    <div class="profile-avatar large">👤</div>
+                    <h3 id="profile-username">Username</h3>
+                    <p class="profile-caption">Your QuizMaster profile</p>
+
+                    <div class="profile-stat">
+                        <span>Total attempts</span>
+                        <strong id="profile-attempts">0</strong>
+                    </div>
+
+                    <div class="profile-stat">
+                        <span>Average score</span>
+                        <strong id="profile-average">0 / 150</strong>
+                    </div>
+
+                    <h4>Recent results</h4>
+                    <div id="profile-history" class="profile-history">
+                        <p>No quiz attempts yet.</p>
+                    </div>
+                </div>
+            </aside>
+
+
+            <!-- MAIN CONTENT -->
+            <main class="content-area">
+
+                <!-- DASHBOARD PAGE -->
+                <section id="dashboard-page" class="page">
+                    <header class="topbar">
+                        <div>
+                            <p class="eyebrow">YOUR LEARNING SPACE</p>
+                            <h1 id="welcome-heading">Welcome to QuizMaster!</h1>
+                            <p class="muted">Choose a category and challenge yourself.</p>
+                        </div>
+                    </header>
+
+                    <div class="dashboard-banner">
+                        <div class="banner-content">
+                            <p class="eyebrow">READY FOR A CHALLENGE?</p>
+                            <h2>Knowledge is your superpower.</h2>
+                            <p>Practice, improve and track your progress with every quiz.</p>
+                        </div>
+                        <div class="banner-decoration">✦</div>
+                    </div>
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">EXPLORE</p>
+                            <h2>Choose your category</h2>
+                        </div>
+                    </div>
+
+                    <div id="category-grid" class="category-grid">
+
+                        <article class="category-card" data-category="general-knowledge">
+                            <div class="category-icon">🌍</div>
+                            <h3>General Knowledge</h3>
+                            <p>Explore facts about the world.</p>
+                            <button class="primary-btn category-start" data-category="general-knowledge">Explore Quiz</button>
+                        </article>
+
+                        <article class="category-card" data-category="programming">
+                            <div class="category-icon">💻</div>
+                            <h3>Programming</h3>
+                            <p>Test your coding knowledge.</p>
+                            <button class="primary-btn category-start" data-category="programming">Explore Quiz</button>
+                        </article>
+
+                        <article class="category-card" data-category="mathematics">
+                            <div class="category-icon">📐</div>
+                            <h3>Mathematics</h3>
+                            <p>Challenge your mathematical skills.</p>
+                            <button class="primary-btn category-start" data-category="mathematics">Explore Quiz</button>
+                        </article>
+
+                        <article class="category-card" data-category="logical-reasoning">
+                            <div class="category-icon">🧠</div>
+                            <h3>Logical Reasoning</h3>
+                            <p>Think logically and solve puzzles.</p>
+                            <button class="primary-btn category-start" data-category="logical-reasoning">Explore Quiz</button>
+                        </article>
+
+                        <article class="category-card" data-category="number-guessing">
+                            <div class="category-icon">🔢</div>
+                            <h3>Number Guessing</h3>
+                            <p>Discover patterns and solve numbers.</p>
+                            <button class="primary-btn category-start" data-category="number-guessing">Explore Quiz</button>
+                        </article>
+
+                    </div>
+                </section>
+
+
+                <!-- CATEGORY PAGE -->
+                <section id="category-page" class="page hidden">
+                    <button type="button" id="back-dashboard" class="back-button">← Dashboard</button>
+
+                    <p class="eyebrow">QUIZ CATEGORY</p>
+                    <h1 id="category-title">General Knowledge</h1>
+                    <p class="muted">Choose your difficulty level to begin.</p>
+
+                    <div class="level-grid">
+                        <article class="level-card easy-level">
+                            <span class="level-icon">🌱</span>
+                            <h3>Easy</h3>
+                            <p>Build your confidence.</p>
+                            <button class="primary-btn level-start" data-level="easy">Start Easy</button>
+                        </article>
+
+                        <article class="level-card medium-level">
+                            <span class="level-icon">⚡</span>
+                            <h3>Medium</h3>
+                            <p>Challenge your knowledge.</p>
+                            <button class="primary-btn level-start" data-level="medium">Start Medium</button>
+                        </article>
+
+                        <article class="level-card hard-level">
+                            <span class="level-icon">🔥</span>
+                            <h3>Hard</h3>
+                            <p>Push your limits.</p>
+                            <button class="primary-btn level-start" data-level="hard">Start Hard</button>
+                        </article>
+                    </div>
+
+                    <div class="history-section">
+                        <div class="section-heading">
+                            <div>
+                                <p class="eyebrow">YOUR PROGRESS</p>
+                                <h2>Category quiz history</h2>
+                            </div>
+                        </div>
+                        <div id="category-history" class="history-list">
+                            <p>No attempts in this category yet.</p>
+                        </div>
+                    </div>
+                </section>
+
+
+                <!-- QUIZ PAGE -->
+                <section id="quiz-section" class="page hidden">
+                    <div class="quiz-header">
+                        <button type="button" id="quit-quiz" class="back-button">← Exit Quiz</button>
+                        <span id="quiz-level-label" class="level-label">EASY</span>
+                    </div>
+
+                    <div class="quiz-card">
+                        <div class="quiz-progress-info">
+                            <span id="question-counter">Question 1 of 15</span>
+                            <span id="quiz-score">Score: 0</span>
+                        </div>
+
+                        <div class="progress-track">
+                            <div id="progress-bar" class="progress-bar"></div>
+                        </div>
+
+                        <p class="eyebrow">QUESTION</p>
+                        <h2 id="question-text">Your question appears here.</h2>
+
+                        <div id="answer-options" class="answer-options"></div>
+
+                        <p id="answer-feedback" class="answer-feedback"></p>
+
+                        <button type="button" id="next-question" class="primary-btn next-btn" disabled>
+                            Next Question →
+                        </button>
+                    </div>
+                </section>
+
+
+                <!-- RESULTS PAGE -->
+                <section id="results-section" class="page hidden">
+                    <div class="results-card">
+                        <div class="results-icon">🏆</div>
+                        <p class="eyebrow">QUIZ COMPLETED</p>
+                        <h1>Your Results</h1>
+                        <p id="result-category" class="muted">Category • Easy</p>
+
+                        <div class="score-circle">
+                            <strong id="final-score">0</strong>
+                            <span>out of 150</span>
+                        </div>
+
+                        <h2 id="result-message">Well done!</h2>
+                        <p id="result-details">You completed your quiz.</p>
+
+                        <button type="button" id="result-dashboard" class="primary-btn">
+                            Back to Dashboard
+                        </button>
+                    </div>
+                </section>
+
+            </main>
+        </section>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

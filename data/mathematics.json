@@ -1,0 +1,465 @@
+
+[
+  {
+    "question": "What is 5 + 7?",
+    "options": ["10", "11", "12", "13"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 9 × 6?",
+    "options": ["45", "54", "56", "64"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 100 − 35?",
+    "options": ["55", "60", "65", "75"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is half of 80?",
+    "options": ["20", "30", "40", "50"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many degrees are in a right angle?",
+    "options": ["45", "60", "90", "180"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 15 + 25?",
+    "options": ["30", "35", "40", "45"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 12 × 12?",
+    "options": ["124", "144", "132", "154"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 81 ÷ 9?",
+    "options": ["7", "8", "9", "10"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the perimeter of a square with side 5 cm?",
+    "options": ["10 cm", "15 cm", "20 cm", "25 cm"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 25% of 200?",
+    "options": ["25", "40", "50", "75"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which is the smallest prime number?",
+    "options": ["0", "1", "2", "4"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 3 squared?",
+    "options": ["6", "9", "12", "15"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many sides does a hexagon have?",
+    "options": ["Five", "Six", "Seven", "Eight"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 1 kilometre in metres?",
+    "options": ["100", "500", "1000", "10000"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the value of 7 × 8?",
+    "options": ["48", "54", "56", "64"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 144 divided by 12?",
+    "options": ["10", "11", "12", "14"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the next number: 2, 4, 6, 8, ...?",
+    "options": ["9", "10", "11", "12"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the area of a rectangle with length 6 cm and width 4 cm?",
+    "options": ["10 cm²", "20 cm²", "24 cm²", "28 cm²"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 0.5 as a percentage?",
+    "options": ["5%", "25%", "50%", "75%"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the Roman numeral for 10?",
+    "options": ["V", "X", "L", "C"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 18 + 17?",
+    "options": ["33", "34", "35", "36"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the cube of 2?",
+    "options": ["4", "6", "8", "16"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many degrees are in a straight angle?",
+    "options": ["90", "120", "180", "360"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 20% of 50?",
+    "options": ["5", "10", "15", "20"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the average of 4, 6 and 8?",
+    "options": ["5", "6", "7", "8"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Solve: 3x + 5 = 20.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the square root of 196?",
+    "options": ["12", "13", "14", "16"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is 15% of 300?",
+    "options": ["30", "35", "45", "60"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the value of 2⁵?",
+    "options": ["16", "24", "32", "64"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the HCF of 24 and 36?",
+    "options": ["6", "8", "12", "18"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the LCM of 6 and 8?",
+    "options": ["12", "18", "24", "48"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Solve: 5x = 45.",
+    "options": ["5", "8", "9", "10"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the sum of the interior angles of a triangle?",
+    "options": ["90°", "180°", "270°", "360°"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "A product costs ₹800 and has a 10% discount. What is its sale price?",
+    "options": ["₹700", "₹720", "₹740", "₹780"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the value of 3/4 + 1/4?",
+    "options": ["1/2", "3/4", "1", "2"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the median of 3, 7, 9, 11, 15?",
+    "options": ["7", "9", "11", "15"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the area of a circle with radius 7 cm? Use π = 22/7.",
+    "options": ["44 cm²", "77 cm²", "154 cm²", "308 cm²"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If a car travels 120 km in 2 hours, what is its average speed?",
+    "options": ["40 km/h", "50 km/h", "60 km/h", "80 km/h"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the value of 7² − 5²?",
+    "options": ["12", "20", "24", "30"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is 40% of 250?",
+    "options": ["80", "90", "100", "120"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If the ratio is 2:3 and the total is 25, what is the smaller part?",
+    "options": ["5", "10", "12", "15"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Solve: 2(x + 3) = 16.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the next prime number after 19?",
+    "options": ["20", "21", "23", "25"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the perimeter of a rectangle measuring 9 cm by 5 cm?",
+    "options": ["14 cm", "28 cm", "35 cm", "45 cm"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the probability of getting a head when tossing a fair coin?",
+    "options": ["1/4", "1/3", "1/2", "1"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the value of 144 ÷ 12 + 5?",
+    "options": ["12", "15", "17", "20"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the simple interest on ₹1000 at 5% per year for 2 years?",
+    "options": ["₹50", "₹100", "₹150", "₹200"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the sum of the first 10 positive integers?",
+    "options": ["45", "50", "55", "60"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If x² = 81 and x is positive, what is x?",
+    "options": ["7", "8", "9", "10"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the slope of the line y = 3x + 4?",
+    "options": ["3", "4", "7", "1"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Solve the equation x² − 5x + 6 = 0. What are its roots?",
+    "options": ["1 and 6", "2 and 3", "-2 and -3", "1 and 5"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the derivative of x³ with respect to x?",
+    "options": ["x²", "2x", "3x²", "3x"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the integral of 2x with respect to x?",
+    "options": ["x² + C", "2x² + C", "x + C", "2 + C"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the determinant of the matrix [[1, 2], [3, 4]]?",
+    "options": ["-2", "2", "10", "4"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the sum of the first n positive integers?",
+    "options": ["n²", "n(n+1)/2", "n(n−1)/2", "2n"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the value of sin 30°?",
+    "options": ["0", "1/2", "√3/2", "1"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the value of cos 60°?",
+    "options": ["0", "1/2", "√3/2", "1"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If log₁₀(1000) = x, what is x?",
+    "options": ["2", "3", "4", "10"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the sum of the interior angles of a hexagon?",
+    "options": ["540°", "600°", "720°", "900°"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A fair die is rolled. What is the probability of getting an even number?",
+    "options": ["1/6", "1/3", "1/2", "2/3"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many different ways can 5 distinct books be arranged in a row?",
+    "options": ["25", "60", "100", "120"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the distance between (0, 0) and (3, 4)?",
+    "options": ["3", "4", "5", "7"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What are the roots of x² − 9 = 0?",
+    "options": ["3 only", "-3 only", "3 and -3", "9 and -9"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the value of 5! (5 factorial)?",
+    "options": ["25", "60", "100", "120"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the derivative of sin x?",
+    "options": ["cos x", "-cos x", "sin x", "-sin x"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the sum of an infinite geometric series with first term 4 and common ratio 1/2?",
+    "options": ["4", "6", "8", "10"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the standard deviation of the values 5, 5, 5, 5?",
+    "options": ["0", "1", "2", "5"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If two angles of a triangle are 45° and 65°, what is the third angle?",
+    "options": ["60°", "70°", "80°", "90°"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the value of (2³ × 2⁴) ÷ 2²?",
+    "options": ["16", "24", "32", "64"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the coefficient of x² in the expansion of (x + 2)²?",
+    "options": ["1", "2", "4", "8"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the limit of (x² − 1)/(x − 1) as x approaches 1?",
+    "options": ["0", "1", "2", "Undefined"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many diagonals does a decagon have?",
+    "options": ["25", "30", "35", "40"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the value of the determinant of an identity matrix of order 3?",
+    "options": ["0", "1", "3", "9"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If a = 2 and b = 3, what is the value of a³ + b²?",
+    "options": ["13", "15", "17", "19"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the probability of getting two heads in two tosses of a fair coin?",
+    "options": ["1/2", "1/3", "1/4", "3/4"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the volume of a sphere with radius 3 units?",
+    "options": ["9π", "18π", "27π", "36π"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the value of the sum of the roots of ax² + bx + c = 0?",
+    "options": ["b/a", "-b/a", "c/a", "-c/a"],
+    "answer": 1,
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,477 @@
+
+[
+  {
+    "question": "Find the next number: 2, 4, 6, 8, ?",
+    "options": ["9", "10", "12", "14"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the odd one out.",
+    "options": ["Apple", "Mango", "Carrot", "Banana"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "If CAT is coded as DBU, how is DOG coded?",
+    "options": ["EPH", "CNG", "FQI", "EOG"],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Complete the series: 5, 10, 15, 20, ?",
+    "options": ["22", "24", "25", "30"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which number does not belong?",
+    "options": ["2", "4", "6", "9"],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "question": "A is taller than B. B is taller than C. Who is the shortest?",
+    "options": ["A", "B", "C", "Cannot say"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Complete the series: A, C, E, G, ?",
+    "options": ["H", "I", "J", "K"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "If today is Monday, what day will it be after 3 days?",
+    "options": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which is different from the others?",
+    "options": ["Square", "Triangle", "Circle", "Cube"],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the next number: 1, 2, 4, 8, ?",
+    "options": ["10", "12", "14", "16"],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Book is to Reading as Fork is to ____.",
+    "options": ["Writing", "Eating", "Walking", "Sleeping"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "If 1 = A, 2 = B, 3 = C, what is 4?",
+    "options": ["C", "D", "E", "F"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the next number: 10, 20, 30, 40, ?",
+    "options": ["45", "50", "55", "60"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which word does not belong?",
+    "options": ["Rose", "Lily", "Lotus", "Tiger"],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "question": "A clock shows 3:00. What is the angle between its hands?",
+    "options": ["45°", "60°", "90°", "180°"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Complete the series: Z, Y, X, W, ?",
+    "options": ["U", "V", "T", "S"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "If all cats are animals, which statement must be true?",
+    "options": ["All animals are cats", "All cats are animals", "No cats are animals", "All animals are pets"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the next number: 3, 6, 9, 12, ?",
+    "options": ["13", "14", "15", "18"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which is the odd one out?",
+    "options": ["Monday", "Tuesday", "January", "Friday"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "A person faces North and turns right. Which direction is the person facing?",
+    "options": ["West", "South", "East", "North"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Complete the analogy: Hand is to Glove as Foot is to ____.",
+    "options": ["Hat", "Sock", "Shirt", "Belt"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the next number: 100, 90, 80, 70, ?",
+    "options": ["65", "60", "55", "50"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "If yesterday was Sunday, what is today?",
+    "options": ["Saturday", "Monday", "Tuesday", "Friday"],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which shape has four equal sides and four right angles?",
+    "options": ["Rectangle", "Triangle", "Square", "Circle"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the missing number: 7, 14, 21, 28, ?",
+    "options": ["30", "32", "35", "42"],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "question": "Find the next number: 2, 6, 12, 20, 30, ?",
+    "options": ["36", "40", "42", "44"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If TABLE is coded as UBCMF, how is CHAIR coded?",
+    "options": ["DIBJS", "DIBIR", "BGAHQ", "EJCKT"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "A is the brother of B. B is the sister of C. How is A related to C?",
+    "options": ["Father", "Brother", "Uncle", "Cousin"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing letter: B, E, H, K, ?",
+    "options": ["L", "M", "N", "O"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Five people are standing in a line. Ravi is ahead of Amit but behind Neha. Who is ahead of Ravi?",
+    "options": ["Amit", "Neha", "Cannot say", "Both Amit and Ravi"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If 3 pencils cost ₹15, what is the cost of 7 pencils?",
+    "options": ["₹25", "₹30", "₹35", "₹40"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the next number: 1, 4, 9, 16, 25, ?",
+    "options": ["30", "36", "40", "49"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "All roses are flowers. Some flowers fade quickly. Which conclusion is definitely true?",
+    "options": ["All roses fade quickly", "Some roses fade quickly", "All roses are flowers", "No flowers fade quickly"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "A person walks 5 km North, then 5 km East. In which direction is the person from the starting point?",
+    "options": ["North-West", "South-East", "North-East", "South-West"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the next number: 81, 27, 9, 3, ?",
+    "options": ["0", "1", "2", "6"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If MONDAY is coded as NPOEBZ, how is SUNDAY coded?",
+    "options": ["TVOEBZ", "RTMCZX", "TVOFCZ", "TVODBZ"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which number is missing: 4, 9, 16, 25, ?, 49?",
+    "options": ["30", "32", "36", "40"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If 8 workers finish a job in 6 days, how many days will 4 workers take at the same rate?",
+    "options": ["3", "6", "9", "12"],
+    "answer": 3,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the odd pair.",
+    "options": ["2–4", "3–9", "4–16", "5–20"],
+    "answer": 3,
+    "difficulty": "medium"
+  },
+  {
+    "question": "A is older than B, and B is older than C. Who is the oldest?",
+    "options": ["A", "B", "C", "Cannot determine"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Complete the sequence: AZ, BY, CX, DW, ?",
+    "options": ["EV", "FU", "EW", "EX"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If 12 machines make 12 items in 12 minutes, how long will 6 machines take to make 6 items?",
+    "options": ["6 minutes", "12 minutes", "18 minutes", "24 minutes"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "A clock gains 5 minutes every hour. How many minutes will it gain in 6 hours?",
+    "options": ["20", "25", "30", "35"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the next number: 2, 3, 5, 8, 12, 17, ?",
+    "options": ["21", "22", "23", "24"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If all birds have wings and a sparrow is a bird, what must be true?",
+    "options": ["A sparrow has wings", "All winged animals are sparrows", "A sparrow cannot fly", "All birds are sparrows"],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "question": "In a class of 30 students, Maya ranks 8th from the top. What is her rank from the bottom?",
+    "options": ["21st", "22nd", "23rd", "24th"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the missing number: 2, 5, 11, 23, 47, ?",
+    "options": ["93", "94", "95", "96"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "If today is Wednesday, what day will it be after 100 days?",
+    "options": ["Thursday", "Friday", "Saturday", "Sunday"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "A is facing South. A turns 90 degrees clockwise. Which direction is A facing?",
+    "options": ["East", "West", "North", "South"],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Find the next number: 1, 1, 2, 3, 5, 8, ?",
+    "options": ["11", "12", "13", "15"],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "question": "Six people sit around a circular table. How many different arrangements are possible if rotations are considered identical?",
+    "options": ["24", "60", "120", "720"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If the day before yesterday was Thursday, what day will it be tomorrow?",
+    "options": ["Sunday", "Monday", "Tuesday", "Wednesday"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 3, 8, 15, 24, 35, ?",
+    "options": ["44", "46", "48", "50"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A and B together can complete a task in 6 days. A alone takes 10 days. How many days does B alone take?",
+    "options": ["12", "15", "18", "20"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If every letter is replaced by the letter two places after it in the alphabet, what does CODE become?",
+    "options": ["EQFG", "DQEF", "EPFG", "EQGE"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A person is facing North. They turn 135 degrees clockwise. Which direction are they facing?",
+    "options": ["North-East", "South-East", "South-West", "North-West"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the next number: 1, 8, 27, 64, 125, ?",
+    "options": ["196", "216", "225", "256"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "In a code, 246 means BIG and 358 means CAT. What digit represents the letter that appears in both codes?",
+    "options": ["2", "3", "5", "8"],
+    "answer": 0,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If all A are B and no B are C, which statement must be true?",
+    "options": ["Some A are C", "No A are C", "All C are A", "Some B are A"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A family has two parents and three children. Each child has one brother and two sisters. How many children are there?",
+    "options": ["2", "3", "4", "5"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing term: 2, 12, 36, 80, 150, ?",
+    "options": ["216", "240", "252", "280"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If 5 people can paint 5 walls in 5 hours, how many hours will 10 people take to paint 10 walls at the same rate?",
+    "options": ["2.5", "5", "10", "20"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A man is 4 times as old as his son. In 20 years, he will be twice as old as his son. How old is the son now?",
+    "options": ["5", "10", "15", "20"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the next pair: AB, DE, GH, JK, ?",
+    "options": ["LM", "MN", "NO", "OP"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "In a row of 40 students, Ravi is 12th from the left and Meena is 15th from the right. How many students are between them if Ravi is to the left of Meena?",
+    "options": ["12", "13", "14", "15"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the next number: 7, 14, 28, 56, 112, ?",
+    "options": ["196", "210", "224", "240"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If the letters of the word LISTEN are rearranged to form a meaningful word, which is possible?",
+    "options": ["SILENT", "TINSEL", "ENLIST", "All of these"],
+    "answer": 3,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Three boxes are labelled Apples, Oranges and Mixed. Every label is wrong. Which box should you sample from first to identify all boxes?",
+    "options": ["Apples", "Oranges", "Mixed", "Any box"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A clock shows 4:20. What is the smaller angle between the hour and minute hands?",
+    "options": ["0°", "10°", "20°", "30°"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing number: 121, 144, 169, 196, ?",
+    "options": ["210", "216", "225", "256"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If P is the mother of Q, Q is the father of R, and R is the sister of S, how is P related to S?",
+    "options": ["Mother", "Grandmother", "Aunt", "Sister"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the next number: 4, 9, 19, 39, 79, ?",
+    "options": ["149", "159", "169", "179"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If 3 workers complete 3 tasks in 3 days, how many days will 9 workers take to complete 9 tasks at the same rate?",
+    "options": ["1", "3", "6", "9"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A number is increased by 20% and then decreased by 20%. What is the overall change?",
+    "options": ["No change", "4% increase", "4% decrease", "2% decrease"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the missing letter: C, F, J, O, U, ?",
+    "options": ["A", "B", "C", "D"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "If 1 January is a Monday in a non-leap year, what day is 1 February?",
+    "options": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A cube is painted on all six faces and cut into 27 equal smaller cubes. How many smaller cubes have exactly two painted faces?",
+    "options": ["8", "12", "16", "20"],
+    "answer": 1,
+    "difficulty": "hard"
+  },
+  {
+    "question": "Find the next number: 2, 10, 30, 68, 130, ?",
+    "options": ["210", "216", "222", "230"],
+    "answer": 2,
+    "difficulty": "hard"
+  },
+  {
+    "question": "A person walks 10 km North, 6 km East, then 10 km South. Where are they relative to the starting point?",
+    "options": ["6 km East", "6 km West", "10 km North", "10 km South"],
+    "answer": 0,
+    "difficulty": "hard"
+  }
+]
